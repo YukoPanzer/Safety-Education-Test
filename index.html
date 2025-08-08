@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>A.R.O. 안전보건교육</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>A.R.O. 안전보건교육 플랫폼</h1>
+    <nav class="pc-nav">
+      <a href="#lecture">강의</a>
+      <a href="#quiz">퀴즈</a>
+      <a href="#certificate">수료증</a>
+    </nav>
+    <button id="mobile-menu-toggle" aria-label="메뉴 열기">☰</button>
+    <nav class="mobile-nav" id="mobile-nav">
+      <a href="#lecture">강의</a>
+      <a href="#quiz">퀴즈</a>
+      <a href="#certificate">수료증</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="lecture">
+      <h2>교육 영상</h2>
+      <video controls src="lecture.mp4" controlsList="nodownload"></video>
+    </section>
+
+    <section id="quiz">
+      <h2>퀴즈</h2>
+      <form id="quiz-form">
+        <fieldset>
+          <legend>1. 안전모 착용의 주된 이유는?</legend>
+          <label><input type="radio" name="q1" value="오염" required /> 오염</label><br />
+          <label><input type="radio" name="q1" value="충격으로 인한 손상" /> 충격으로 인한 손상</label><br />
+          <label><input type="radio" name="q1" value="색상변화" /> 색상변화</label>
+        </fieldset>
+        <fieldset>
+          <legend>2. 추락 방지를 위해 필수인 장비는?</legend>
+          <label><input type="radio" name="q2" value="안전모" required /> 안전모</label><br />
+          <label><input type="radio" name="q2" value="안전화" /> 안전화</label><br />
+          <label><input type="radio" name="q2" value="안전대(하네스)" /> 안전대(하네스)</label>
+        </fieldset>
+        <button type="submit">제출하기</button>
+      </form>
+      <div id="quiz-result"></div>
+    </section>
+
+    <section id="certificate">
+      <h2>수료증 발급</h2>
+      <button id="print-cert-btn">수료증 출력하기</button>
+      <div id="cert-status"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
